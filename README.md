@@ -44,6 +44,8 @@ Cited by **[Adobe Research](https://arxiv.org/abs/2606.24083)** · A/B tested by
 
 **[Install](#install) · [New in 5.0](#new-in-50-read-less-reads-your-question) · [Six rocks](#six-rocks-one-install) · [Proof](#proof) · [Say less](#say-less-the-caveman-voice) · [Read less](#read-less-429-cheaper-sessions) · [Auto](#auto-046x-the-cost-of-opus-at-xhigh-interim) · [Blocks](#blocks-code-mode-script-written-once) · [Commands](#commands) · [Caveman Cloud](#caveman-cloud)**
 
+<sub>Bahasa Indonesia: <a href="README.id.md">README</a> &middot; <a href="INSTALL.id.md">INSTALL</a></sub>
+
 </div>
 
 ---
